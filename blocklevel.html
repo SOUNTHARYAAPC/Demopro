@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #bg-drone {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100vw;
+            height: 100vh;
+            object-fit: cover;
+            z-index: -1;
+        }
+        /* Basic page style */
+        body{
+            font-family: Arial, Helvetica, sans-serif;
+            margin: 0;
+            padding: 0;
+            color: white;
+            /* Header style */
+        }
+        body:hover{
+            background-color:rgba(0, 0, 0, 0.3); ;
+
+        }
+        header{
+            /* background-color:rgb(71, 231, 231); */
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+        /* Navigation  bar*/
+        nav{
+            /* background-color:rgb(22, 104, 76); */
+            border: 2px solid #ddd;
+            border-radius: 5px;
+            padding: 10px;
+            margin: 10px auto;
+            width: 95%;
+            background-color: rgba(0, 0, 0, 0.3);
+        }
+        nav ul{
+            list-style-type: none;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content:center
+        }
+        nav ul li{
+            margin: 0 15px;
+        }
+        nav ul li a{
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        /* Main content */
+        main{
+            padding: 20px;
+        }
+        main section:hover{
+            background-color: rgba(0, 0, 0, 0.3);
+        }
+        main article:hover{
+            background-color: rgba(0, 0, 0, 0.3);
+        }
+
+        /* Section and article styling */
+        section,article{
+            border: 1px solid #ddd;
+            margin: 15px 0;
+            padding: 15px;
+            border-radius: 5px;
+        }
+        .con:hover{
+            background-color: rgba(0, 0, 0, 0.3);
+        }
+        /* footer style */
+        footer{
+            border: white;
+            text-align: center;
+            padding: 10px;
+            
+        }
+    </style>
+</head>
+<body>
+    <video autoplay muted loop id="bg-drone">
+  <source src="waterfalls1.mp4" type="video/mp4">
+</video>
+    <!-- Header Block -->
+    <header>
+        <h1>Courtallam Tourism</h1>
+    <p>Nature’s Healing Falls & Serene Hills</p>
+    </header>
+    <!-- Navigation Section -->
+    <nav>
+        <ul>
+            <li><a href="#Home">Home</a></li>
+            <li><a href="#Attractions">Attractions</a></li>
+            <li><a href="#Ticket Booking">Ticket Booking</a></li>
+            <li><a href="#Hotels">Hotels</a></li>
+            <li><a href="#About">About</a></li>
+            <li><a href="#Contact">Contact</a></li>
+        </ul>
+    </nav>
+    <!-- Main Content -->
+     <main>
+    <!-- Section block -->
+     <section>
+        <h2 id="Home">Home</h2>
+        <p>Courtallam — Nature’s Healing Falls.<br>Refresh under cascading waters and lush green hills.<br>Best time: June–September for full flows; October–March for pleasant weather.<br>Plan your visit — easy road access from Tenkasi/Tirunelveli.</p>
+    </section>
+    <!-- Article Section  -->
+     <article>
+        <h2 id="Attractions">Attractions</h2>
+        <p>Main Falls – The most popular waterfall, located near the town center.<br>Five Falls – Water splits into five streams, creating a unique view.<br>Old Courtallam Falls – Peaceful spot with fewer crowds.<br>Tiger Falls – Small and safe, ideal for families.<br>Shenbagadevi Falls – Requires a short trek; surrounded by natural beauty.<br>Honey Falls – Accessible by walk; known for clean and fresh water.</p>
+     </article>
+     <!-- Another Section -->
+       <section>
+        <h2 id="Ticket Booking">Ticket Booking</h2>
+         <table border="1" cellpadding="8" cellspacing="0">
+         <tr>
+         <th>Place</th>
+         <th>Adults</th>
+         <th>Children</th>
+         <th>Timings</th>
+         </tr>
+         <tr>
+        <td>Main Falls</td>
+        <td>Rs:50</td>
+         <td>Rs:25</td>
+         <td>6:00 AM – 6:00 PM</td>
+        </tr>
+         <tr>
+         <td>Five Falls</td>
+         <td>Rs:40</td>
+         <td>Rs:20</td>
+         <td>6:00 AM – 6:00 PM</td>
+          </tr>
+         <tr>
+         <td>Old Courtallam Falls</td>
+         <td>Rs:30</td>
+        <td>Rs:15</td>
+        <td>7:00 AM – 5:00 PM</td>
+  </tr>
+</table>
+</section>
+<section>
+    <h2 id="Hotels">Hotels</h2>
+    <table border="1" cellpadding="8" cellspacing="0">
+  <tr>
+    <th>Hotel Name</th>
+    <th>Location</th>
+    <th>Price Range (per night)</th>
+    <th>Contact</th>
+  </tr>
+  <tr>
+    <td>Hotel Tamil Nadu</td>
+    <td>Main Falls Road</td>
+    <td>Rs:1,200 – Rs:2,500</td>
+    <td>+91 4633 283456</td>
+  </tr>
+  <tr>
+    <td>Saaral Resort</td>
+    <td>Five Falls Area</td>
+    <td>Rs:2,000 – Rs:4,000</td>
+    <td>+91 4633 274123</td>
+  </tr>
+  <tr>
+    <td>Esakki Resorts</td>
+    <td>Near Bus Stand</td>
+    <td>Rs:1,500 – Rs:3,000</td>
+    <td>+91 4633 275678</td>
+  </tr>
+</table>
+    </section>
+    <section>
+    <h2 id="About">About</h2>
+    <p>Courtallam, often called the <b>“Spa of South India”</b>, is a scenic town in Tamil Nadu famous for its refreshing waterfalls, lush greenery, and pleasant climate. 
+       Located at the foothills of the Western Ghats, it is not just a tourist spot but also a popular health retreat, as the waters here are believed to have medicinal properties. 
+       Courtallam attracts visitors throughout the year, especially during the monsoon season when the waterfalls are in full flow.</p>
+<ul>
+    <li><b>Location:</b> Tenkasi District, Tamil Nadu</li>
+    <li><b>Famous For:</b> Waterfalls, Nature, Wellness Tourism</li>
+    <li><b>Best Time to Visit:</b> June to September</li>
+</ul>
+</section>
+<section>
+    <div class="con">
+    <h2 id="Contact">Contact</h2>
+    <p><strong>Tourism Office (Courtallam):</strong> +91 4633 221234<br>Email: tourism.courtallam@tn.gov.in</p>
+    <p><strong>Hotel Bookings:</strong> +91 4633 223456<br>Email: booking@courtallamhotels.com</p>
+    <p><strong>Emergency Helpline:</strong> 108</p>
+</section>
+</div>
+</main>
+    <!-- Footer block -->
+     <footer>
+     <p>&copy;2025 ABC Courtallam Tourism.All right reserved</p>
+     </footer>
+</body>
+</html>
